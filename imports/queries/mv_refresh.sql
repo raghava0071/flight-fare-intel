@@ -1,0 +1,1 @@
+REFRESH MATERIALIZED VIEW mv_route_airline_daily;
